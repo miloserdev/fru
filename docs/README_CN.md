@@ -1,3 +1,5 @@
+![demo](/docs/demo.png)
+
 # FRU 解析 / 生成工具
 
 [English](/docs/README_EN.md) | **简体中文**

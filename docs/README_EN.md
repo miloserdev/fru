@@ -1,3 +1,5 @@
+![demo](/docs/demo.png)
+
 # FRU Parser / Generator
 
 **English** | [简体中文](/docs/README_CN.md)
